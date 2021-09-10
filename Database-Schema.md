@@ -1,0 +1,1 @@
+![f/r database schema](https://github.com/Jguevara1208/soloProjectPhotos/blob/main/Screen%20Shot%202021-09-10%20at%201.30.17%20PM.png)
